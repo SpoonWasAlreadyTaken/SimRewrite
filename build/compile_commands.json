@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/Spoon/Documents/GitHub/SimRewrite/build",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/sim.dir/main.cpp.o -c /home/Spoon/Documents/GitHub/SimRewrite/main.cpp",
+  "file": "/home/Spoon/Documents/GitHub/SimRewrite/main.cpp",
+  "output": "CMakeFiles/sim.dir/main.cpp.o"
+}
+]

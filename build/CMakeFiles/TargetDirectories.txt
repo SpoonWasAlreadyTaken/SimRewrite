@@ -1,0 +1,3 @@
+/home/Spoon/Documents/GitHub/SimRewrite/build/CMakeFiles/sim.dir
+/home/Spoon/Documents/GitHub/SimRewrite/build/CMakeFiles/edit_cache.dir
+/home/Spoon/Documents/GitHub/SimRewrite/build/CMakeFiles/rebuild_cache.dir
